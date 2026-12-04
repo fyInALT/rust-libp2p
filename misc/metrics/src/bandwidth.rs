@@ -381,8 +381,9 @@ impl<SMInner: AsyncWrite> AsyncWrite for InstrumentedStream<SMInner> {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
     use prometheus_client::encoding::text::encode;
+
+    use super::*;
 
     #[test]
     fn stream_byte_totals_share_the_prometheus_counters() {

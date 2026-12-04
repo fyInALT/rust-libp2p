@@ -33,10 +33,9 @@ use libp2p_swarm::{
         FullyNegotiatedInbound, FullyNegotiatedOutbound, StreamUpgradeError, SubstreamProtocol,
     },
 };
-use web_time::Instant;
-
 #[cfg(feature = "metrics")]
 use prometheus_client::metrics::counter::Counter;
+use web_time::Instant;
 
 use crate::{
     ValidationError,
