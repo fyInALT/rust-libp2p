@@ -1,3 +1,7 @@
+## Unreleased
+
+- Add an optional complete publish payload observer for decoder-delivered copies and successful per-peer outbound queue handoffs.
+
 ## 0.51.0
 - Reconcile cached partial messages for fresh and reconnected recipients when
   identical data is republished, retaining the cached superset and suppressing
